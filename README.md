@@ -1,3 +1,4 @@
+![selftest](https://github.com/stacktime/ZZZAchievement/actions/workflows/selftest.yml/badge.svg)
 # 绝区零 · 成就扫描器（ZZZ Achievement Scanner）
 
 本地跑的小工具：**把游戏切到成就页 → 自动截屏 + 滚动 → OCR 识别 → 和全量成就库模糊匹配 → 输出「还差哪些」**。
