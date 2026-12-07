@@ -1,0 +1,8 @@
+{
+  "monitor": 1,
+  "scroll_clicks": -4,
+  "wait_after_scroll": 0.9,
+  "max_pages": 40,
+  "ocr": { "min_conf": 0.5, "scale": 2.0 },
+  "matcher": { "threshold": 0.86 }
+}

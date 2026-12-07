@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+shots/*.png
+shots/*.jpg
+reports/*
+!reports/.gitkeep
+
+# 解压出来的明文（data/*.gz 才是入库版本）
+data/achievements.json
+data/全成就清单.csv
